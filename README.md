@@ -19,4 +19,4 @@ I am a Computer Engineering student (7th Sem) specializing in **backend infrastr
 * **AI & Media:** Whisper, YuNet, Groq API, FFmpeg, yt-dlp, Data routing
 
 ### 📫 Connect with me
-* **LinkedIn:** [linkedin.com/in/tanveer-singh-1b815b348](https://www.linkedin.com/in/tanveer-singh-1b815b348/)
+* **LinkedIn:** [linkedin.com/in/tanveer-singh05](https://www.linkedin.com/in/tanveer-singh05/)
